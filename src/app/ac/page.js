@@ -13,6 +13,7 @@ const BookingForm = () => {
     contact: "",
     email: "",
     confirmEmail: "",
+    team:"",
   });
 
   const handleChange = (e) => {
@@ -42,8 +43,8 @@ const BookingForm = () => {
     e.preventDefault();
     const currency = "INR";
 
-    const response = await axios.post("https://ecell-orcin.vercel.app/payment/", {
-      amount: 1800 * 100,
+    const response = await axios.post("http://localhost:4000/payment/", {
+      amount: 10 * 100,
       receipt: "AAyu9414",
       currency,
     });
@@ -103,13 +104,14 @@ const BookingForm = () => {
           className="text-2xl text-white md:text-5xl mt-24 md:my-12 font-bold font-Nova uppercase"
           text="Accommodation"
         />
-        <form onSubmit={paymentHandler}>
+        <form onSubmit={handleSubmit}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
               { label: "Name", id: "name", type: "text" },
               { label: "College", id: "college", type: "text" },
               { label: "City", id: "city", type: "text" },
               { label: "Contact", id: "contact", type: "text" },
+              { label: "Team", id: "team", type: "text" },
               { label: "Email", id: "email", type: "email" },
               { label: "Confirm Email", id: "confirmEmail", type: "email" },
             ].map(({ label, id, type }) => (
