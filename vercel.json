@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "echo skip",
+  "buildCommand": "mkdir -p out && cp maintenance.html out/index.html && cp maintenance.html out/404.html",
+  "outputDirectory": "out",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
