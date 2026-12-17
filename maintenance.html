@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
-  <title>Under Maintenance</title>
+  <title>Site Unavailable</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
@@ -21,7 +21,9 @@
     }
     .card { max-width: 560px; }
     .badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-size: 13px;
       letter-spacing: .14em;
       text-transform: uppercase;
@@ -31,6 +33,7 @@
       padding: 6px 14px;
       margin-bottom: 28px;
     }
+    .dot { width: 8px; height: 8px; border-radius: 999px; background: #e5484d; display: inline-block; }
     h1 { font-size: 32px; line-height: 1.2; margin-bottom: 14px; font-weight: 650; }
     p { font-size: 16px; line-height: 1.6; color: #b4bac8; margin-bottom: 10px; }
     a.mail {
@@ -50,11 +53,10 @@
 </head>
 <body>
   <main class="card">
-    <span class="badge">Temporary Maintenance</span>
-    <h1>We&rsquo;ll be back soon</h1>
-    <p>This site is currently down for maintenance.</p>
-    <p>Thanks for your patience &mdash; we&rsquo;re working on it.</p>
-    <a class="mail" href="mailto:rajshekhar020106@gmail.com">Contact for help</a>
+    <span class="badge"><span class="dot"></span>Site Down</span>
+    <h1>This site is currently down</h1>
+    <p>The site is temporarily unavailable.</p>
+    <a class="mail" href="mailto:rajshekhar020106@gmail.com">Contact for assistance</a>
     <p class="muted">For assistance, email rajshekhar020106@gmail.com</p>
   </main>
 </body>
